@@ -1,0 +1,41 @@
+<%- include("partials/header", { title }) %>
+  <!-- Xử lý searchQuery an toàn -->
+  <% const safeSearchQuery = typeof searchQuery !== "undefined" ? searchQuery : ""; %>
+  <body>
+    <!-- Layout wrapper với navbar -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <!-- Sidebar điều hướng -->
+        <%- include("partials/sidebar", { activePage }) %>
+        <div class="layout-page">
+          <!-- Navbar trên cùng -->
+          <%- include("partials/navbar", { title, searchQuery: safeSearchQuery }) %>
+          <div class="content-wrapper">
+            <!-- Container nội dung -->
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <!-- Card giới thiệu về hoa lan -->
+              <div class="card">
+                <div class="card-header">
+                  <h5 class="mb-0">Ve hoa lan</h5>
+                </div>
+                <div class="card-body">
+                  <!-- Nội dung giới thiệu bằng tiếng Việt -->
+                  <p class="mb-0">
+                    Hoa lan tu lau duoc xem la mot trong nhung loai hoa dep va quy phai nhat trong the gioi
+                    thuc vat. Ve dep tinh te, da dang mau sac va hinh dang giup hoa lan tro thanh lua chon
+                    yeu thich cua nguoi choi hoa. Khong chi dep, hoa lan con mang y nghia ve su thanh tao, may
+                    man va thinh vuong. Viec cham soc hoa lan can su kien nhan va hieu biet, nhung doi lai la
+                    trai nghiem thu vi va thu gian.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Footer -->
+            <%- include("partials/footer") %>
+            <div class="content-backdrop fade"></div>
+          </div>
+        </div>
+      </div>
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+<%- include("partials/scripts") %>

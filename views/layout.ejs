@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+<%- include('partials/navbar') %>
+<!-- Layout chính của trang web -->
+<div class="layout-page">
+  <%- include('partials/sidebar') %>
+  <!-- Container chứa nội dung chính -->
+  <div class="content-wrapper">
+    <!-- Nội dung động của từng trang -->
+    <%- body %>
+    <!-- Hiệu ứng nền mờ -->
+    <div class="content-backdrop fade"></div>
+  </div>
+</div>
+<%- include('partials/footer') %>
+<%- include('partials/scripts') %>
